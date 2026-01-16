@@ -1,0 +1,3 @@
+argparse
+python-docx
+lxml>=4.9.1

@@ -5,9 +5,9 @@
    / _, _/  __/ /_/  __(__  ) /_/   |  
   /_/ |_|\___/\__/\___/____/\__/_/|_|  
      
-  ┌────┐    Copyright (c) 2022-2025, Avertium, Inc.
+  ┌────┐    Copyright (c) 2022-2026, Avertium, Inc.
   │ Av │    Created by Jackson Carroll & Eric Richardson & AI
-  └────┘    v0.0.1 / 2025-10-14
+  └────┘    v0.0.4 / 2026-01-16
 ```
 
 # RetestX
